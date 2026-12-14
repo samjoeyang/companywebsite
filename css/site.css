@@ -79,7 +79,7 @@ svg { width: 1em; height: 1em; stroke-width: 1.8; }
 .icon-moon { display: none; }
 html[data-theme="dark"] .icon-sun { display: none; }
 html[data-theme="dark"] .icon-moon { display: block; }
-.lang-btn { width: auto; padding: 0 10px; font-size: 12px; font-weight: 700; letter-spacing: .02em; }
+.lang-btn { width: auto; display: inline-flex; align-items: center; justify-content: center; white-space: nowrap; padding: 0 10px; font-size: 12px; line-height: 1; font-weight: 700; letter-spacing: .02em; }
 .lang-btn span { color: var(--muted); font-weight: 500; }
 .menu-btn { display: none; }
 
