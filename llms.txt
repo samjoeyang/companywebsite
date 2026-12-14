@@ -12,7 +12,7 @@
 
 ## 公开入口
 
-- [公司官网](https://www.zhenzhidaole.com/)：公司介绍、服务能力、产品矩阵
+- [公司官网](http://www.zhenzhidaole.com/)：公司介绍、服务能力、产品矩阵
 - [朕知道了产品门户](https://products.zhenzhidaole.com/)：网页应用、桌面端、AI Skill、API 的统一目录
 - [UNOAuth 统一认证](https://auth.zhenzhidaole.com/)：统一身份认证中心
 - [UNOPay 统一支付](https://pay.zhenzhidaole.com/)：微信支付 / 支付宝统一收银
