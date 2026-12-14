@@ -1,0 +1,36 @@
+# 上海不丁网络科技有限公司（不丁科技 / 朕知道了）
+
+> 成立于 2016 年，位于上海。从事软件开发、企业信息化、知识产权工具与 AI 应用；同时运营自有产品矩阵与统一账号/支付平台。
+
+## 关键事实
+
+- 公司成立：2016 年 10 月（团队自 2014 年起从事互联网开发）
+- 产品矩阵：11 款网页应用、4 款桌面产品、23 个 AI Skill（来源：朕知道了产品门户，2026-12）
+- 核心能力：软件定制开发、企业信息化（UNO ECP）、微信生态与小程序、网站与 H5、数据采集与分析、知识产权工具
+- 产品原则：本地优先、数据主权、长期维护
+- 备案：沪ICP备16026029号-2；沪公网安备31010402005648号
+
+## 公开入口
+
+- [公司官网](https://www.zhenzhidaole.com/)：公司介绍、服务能力、产品矩阵
+- [朕知道了产品门户](https://products.zhenzhidaole.com/)：网页应用、桌面端、AI Skill、API 的统一目录
+- [UNOAuth 统一认证](https://auth.zhenzhidaole.com/)：统一身份认证中心
+- [UNOPay 统一支付](https://pay.zhenzhidaole.com/)：微信支付 / 支付宝统一收银
+- [接口文档](https://utils.api.zhenzhidaole.com/doc)：后端 API 说明
+
+## 代表产品
+
+- [SwitchKit](https://switchkit.zhenzhidaole.com/) — macOS 菜单栏快捷开关与资源释放
+- [unobox](https://unobox.zhenzhidaole.com/) — 跨平台私有即时通讯，9 种 AI 模型，端到端加密
+- [UNOEditor](https://unoeditor.zhenzhidaole.com/) — Markdown 排版主题编辑器
+- [PDF Studio](https://pdfstudio.zhenzhidaole.com/) — 本地优先 PDF 工作台
+- [司法资源工具](https://legaldata.zhenzhidaole.com/) — 律师、公证、司法鉴定等机构查询与测算
+- [电子书阅读器](https://ebookreader.zhenzhidaole.com/) — 多格式在线阅读
+- [Excel 处理工具](https://excelprocessor.tools.zhenzhidaole.com/) — 在线表格处理
+- [视频播放器](https://player.zhenzhidaole.com/) — 网页播放器
+
+## 来源与核验
+
+- 公司信息、备案号：原公司官网 index.html（本地仓库备份于 companywebsite-backup-20261214-134824）
+- 产品数量与描述：https://products.zhenzhidaole.com/ 页面与其前端脚本
+- 子域名可访问性：证书透明度日志（crt.sh）、DNS 解析与 HTTPS 探测，探测时间 2026-12-14

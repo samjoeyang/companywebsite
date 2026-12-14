@@ -1,0 +1,118 @@
+# companywebsite 最终用户许可协议（EULA）
+
+**版本：1.0 | 生效日期：2026-12-14 | 适用对象：本仓库源代码与静态资源**
+
+---
+
+## 中文版本（以本版本为准）
+
+### 1. 许可授予
+
+本仓库著作权人 **SamjoeYang**（以下简称"许可人"）授予您（以下简称"用户"）一项全球范围内、非排他性、不可转让、可撤销的免费许可，允许您：
+
+1. 查看、阅读本仓库源代码，用于了解实现方式；
+2. 在本地运行本静态站点，用于个人学习或评估；
+3. 在不修改源代码的前提下，通过超链接引用本站公开页面。
+
+本仓库为 **Source Available（源码可见）** 项目：源码公开不等于授予修改权、再分发权或商业使用权。
+
+### 2. 限制条款
+
+除本协议明确授予的权利外，所有权利均由许可人保留。未经许可人事先书面同意，用户不得：
+
+1. 修改、改编、翻译本仓库源码或基于其创作衍生作品；
+2. 复制、镜像、再分发本仓库全部或实质性部分；
+3. 将本仓库用于商业 hosted 服务、付费模板或对外交付项目；
+4. 移除、修改或遮盖版权、商标、备案与品牌声明；
+5. 将本仓库用于任何违法目的。
+
+### 3. 商业授权
+
+如需定制、二次开发、品牌替换或商业部署，须另行签订书面商业授权协议。联系渠道以官网公开入口为准。未取得书面授权的商业使用均属侵权。
+
+### 4. 开源组件声明
+
+本仓库包含以下第三方组件，其使用受各自许可证约束：
+
+| 组件 | 许可证 | 用途 |
+|------|--------|------|
+| Lucide 0.468.0 | ISC | 图标库（`js/lucide.min.js`） |
+| Bootstrap 4.6.0 | MIT | 旧版页面遗留资源 |
+| jQuery 3.5.1 | MIT | 旧版页面遗留资源 |
+| Font Awesome Free 5.15.3 | MIT / CC BY 4.0 / SIL OFL 1.1 | 旧版页面遗留资源 |
+
+上述组件的权利归各自权利人所有；许可人不因其随仓库分发而放弃自身权利。
+
+### 5. 知识产权
+
+本仓库及站点的全部所有权与知识产权，包括但不限于源代码、页面设计、文案、名称、Logo 与品牌，均为许可人或相关权利人独占财产。本协议不转让任何所有权。
+
+### 6. 免责声明
+
+本仓库按"现状"提供，不附带任何明示或默示保证，包括但不限于适销性、特定用途适用性与非侵权性。许可人不承诺站点持续可用、无缺陷或满足用户特定需求；因使用或无法使用造成的损失，许可人不承担责任。
+
+### 7. 隐私与数据
+
+本站为静态站点，不自行收集或存储用户提交的表单数据。页面加载的第三方统计脚本按其自身隐私政策处理数据。用户通过本站跳转至其他子域名服务时，适用该服务的隐私条款。
+
+### 8. 终止
+
+本协议在终止前持续有效。用户违反任何条款时，本许可自动终止；终止后用户必须停止使用并删除本仓库副本。
+
+### 9. 管辖法律
+
+本协议适用中华人民共和国法律。争议应先友好协商；协商不成的，任何一方均可向许可人所在地有管辖权的人民法院提起诉讼。
+
+### 10. 更新
+
+许可人保留随时修改本协议条款的权利。重大变更将通过官网公告更新。继续使用本仓库即表示接受修改后的条款。
+
+---
+
+## English Version (for reference; the Chinese version shall prevail)
+
+### 1. License Grant
+
+The copyright holder, **SamjoeYang** ("Licensor"), grants you ("User") a worldwide, non-exclusive, non-transferable, revocable, royalty-free license to view the source for learning/evaluation, run the static site locally, and link to its public pages without modification.
+
+This repository is **Source Available**: public source code does not imply rights to modify, redistribute, or use it commercially.
+
+### 2. Restrictions
+
+All rights not expressly granted are reserved. Without prior written consent, you may not modify, adapt, translate, or create derivative works; copy, mirror, or redistribute the repository or any substantial part; use it for commercial hosted services, paid templates, or client deliverables; remove proprietary notices; or use it for any unlawful purpose.
+
+### 3. Commercial License
+
+Customisation, derivative development, rebranding, or commercial deployment requires a separate written agreement. Unauthorised commercial use is infringement.
+
+### 4. Open Source Components
+
+Third-party components (Lucide ISC; Bootstrap MIT; jQuery MIT; Font Awesome Free MIT / CC BY 4.0 / SIL OFL 1.1) remain governed by their own licences.
+
+### 5. Intellectual Property
+
+All title and intellectual property rights in the repository and site — including source code, design, copy, names, logos and branding — are the exclusive property of the Licensor or relevant rights holders.
+
+### 6. Disclaimer
+
+The repository is provided "AS IS", without warranties of any kind. The Licensor is not liable for damages arising from use or inability to use it.
+
+### 7. Privacy & Data
+
+This is a static site and does not collect or store form submissions itself. Third-party analytics follow their own policies. External subdomain services apply their own terms.
+
+### 8. Termination
+
+This Agreement remains effective until terminated. Violation terminates the license automatically; the User must then stop using and delete all copies.
+
+### 9. Governing Law
+
+This Agreement is governed by the laws of the People's Republic of China. Disputes shall first be resolved amicably, failing which either party may bring suit in the competent court at the Licensor's domicile.
+
+### 10. Updates
+
+The Licensor may revise these terms at any time. Material changes will be announced on the official site. Continued use constitutes acceptance.
+
+---
+
+**© 2026 SamjoeYang. All rights reserved.**
