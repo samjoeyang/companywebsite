@@ -1,10 +1,10 @@
-const DEFAULT_BASE = 'http://www.zhenzhidaole.com/';
+const DEFAULT_BASE = 'https://www.zhenzhidaole.com/';
 
 export function applyOfficialDomain() {
   const host = location.hostname.toLowerCase();
   let base = null;
   if (/(^|\.)zhenzhidaole\.com$/.test(host)) base = DEFAULT_BASE;
-  else if (/(^|\.)unordinary\.cn$/.test(host)) base = 'http://www.unordinary.cn/';
+  else if (/(^|\.)unordinary\.cn$/.test(host)) base = 'https://www.unordinary.cn/';
   if (!base) return;
 
   const canonical = document.querySelector('link[rel="canonical"]');
