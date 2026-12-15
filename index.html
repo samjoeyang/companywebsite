@@ -23,24 +23,23 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="不丁科技 · 把复杂的技术，做成好用的产品">
   <meta name="twitter:description" content="成立于 2016 年。软件开发、企业信息化、知识产权工具与 AI 应用。">
-  <meta name="theme-color" content="#fbfaf8" media="(prefers-color-scheme: light)">
-  <meta name="theme-color" content="#10141c" media="(prefers-color-scheme: dark)">
+  <meta name="theme-color" content="#fbfaf8">
 
   <link rel="icon" href="assets/favicon/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" href="assets/favicon/favicon.png">
   <link rel="apple-touch-icon" href="assets/favicon/favicon128.ico">
 
-  <!-- 统计代码：两个官网域名分别使用既有统计属性（zhenzhidaole.com / unordinary.cn） -->
-  <script async src="https://www.googletagmanager.com/gtm.js?id=G-HC35MP68T9"></script>
   <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
-    if (/(^|\.)zhenzhidaole\.com$/i.test(location.hostname)) {
-      gtag('config', 'G-HC35MP68T9');
-    } else {
-      gtag('config', 'G-1M261S88YR');
-    }
+    // Apply saved / system theme before the stylesheet paints to avoid a flash.
+    (function () {
+      try {
+        var saved = localStorage.getItem('zzd-site-theme');
+        if (saved !== 'dark' && saved !== 'light') {
+          saved = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+        }
+        document.documentElement.setAttribute('data-theme', saved);
+      } catch (e) {}
+    })();
   </script>
 
   <script type="application/ld+json">
@@ -70,21 +69,20 @@
   }
   </script>
 
-  <link rel="stylesheet" href="css/site.css">
-  <script defer src="js/lucide.min.js"></script>
-  <script defer src="js/site.js"></script>
+  <link rel="stylesheet" href="/src/styles.css">
+  <script type="module" src="/src/main.js"></script>
 </head>
 <body>
   <a class="skip-link" href="#main" data-i18n="skip">跳到主要内容</a>
 
   <header class="site-header" id="top">
     <div class="wrap nav">
-      <a class="brand" href="#top" aria-label="不丁科技首页">
-        <img src="assets/img/logo.png" alt="不丁科技 Logo" width="36" height="50">
+      <a class="brand" href="#top" data-i18n-aria-label="brandAria" aria-label="不丁科技首页">
+        <img src="assets/img/logo.png" alt="不丁科技 Logo" width="36" height="50" data-i18n-alt="logoAlt">
         <span class="brand-text"><strong data-i18n="brand">不丁科技</strong><small data-i18n="brandSub">UNO Tech · 软件与产品</small></span>
       </a>
 
-      <nav class="nav-links" id="nav" aria-label="主导航">
+      <nav class="nav-links" id="nav" data-i18n-aria-label="navAria" aria-label="主导航">
         <a href="#capability" data-i18n="navCapability">核心能力</a>
         <a href="#products" data-i18n="navProducts">产品矩阵</a>
         <a href="#platform" data-i18n="navPlatform">平台服务</a>
@@ -92,13 +90,13 @@
       </nav>
 
       <div class="nav-actions">
-        <button class="icon-btn lang-btn" id="langBtn" type="button" aria-label="Switch language" title="中文 / English">中<span>/EN</span></button>
-        <button class="icon-btn" id="themeBtn" type="button" aria-label="切换深浅主题" title="切换深浅主题">
+        <button class="icon-btn lang-btn" id="langBtn" type="button" data-i18n-aria-label="langAria" data-i18n-title="langTitle" aria-label="Switch to English" title="中文 / English">中<span>/EN</span></button>
+        <button class="icon-btn" id="themeBtn" type="button" data-i18n-aria-label="themeAria" data-i18n-title="themeTitle" aria-label="切换深浅主题" title="切换深浅主题">
           <i data-lucide="sun" class="icon-sun" aria-hidden="true"></i>
           <i data-lucide="moon" class="icon-moon" aria-hidden="true"></i>
         </button>
         <a class="btn btn-small btn-primary nav-cta" href="https://products.zhenzhidaole.com/" target="_blank" rel="noopener" data-i18n="navCta">产品门户</a>
-        <button class="icon-btn menu-btn" id="menuBtn" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="nav">
+        <button class="icon-btn menu-btn" id="menuBtn" type="button" data-i18n-aria-label="menuAria" aria-label="打开菜单" aria-expanded="false" aria-controls="nav">
           <i data-lucide="menu" aria-hidden="true"></i>
         </button>
       </div>
@@ -141,7 +139,7 @@
         </div>
       </div>
 
-      <div class="wrap stats" aria-label="公司数据">
+      <div class="wrap stats" data-i18n-aria-label="statsAria" aria-label="公司数据">
         <div class="stat"><strong>2016</strong><span data-i18n="stat1">公司成立</span></div>
         <div class="stat"><strong>11</strong><span data-i18n="stat2">网页应用</span></div>
         <div class="stat"><strong>4</strong><span data-i18n="stat3">桌面产品</span></div>
@@ -301,9 +299,9 @@
           </div>
         </div>
         <ol class="timeline">
-          <li><time>2014–2015</time><span data-i18n="t1">起点｜相信技术能改变工作方式，第一代 ECP 从想法变成产品</span></li>
-          <li><time>2016</time><span data-i18n="t2">出发｜上海不丁网络科技有限公司成立，把技术理想变成长期事业</span></li>
-          <li><time>2020+</time><span data-i18n="t3">生长｜从企业系统走向微信生态、H5 与数据智能，边界不断打开</span></li>
+          <li><time datetime="2014">2014–2015</time><span data-i18n="t1">起点｜相信技术能改变工作方式，第一代 ECP 从想法变成产品</span></li>
+          <li><time datetime="2016">2016</time><span data-i18n="t2">出发｜上海不丁网络科技有限公司成立，把技术理想变成长期事业</span></li>
+          <li><time datetime="2020">2020+</time><span data-i18n="t3">生长｜从企业系统走向微信生态、H5 与数据智能，边界不断打开</span></li>
           <li><time>NOW</time><span data-i18n="t4">此刻｜拥抱 AI 大模型时代，让工具更聪明，让交付更值得信赖</span></li>
         </ol>
       </div>
@@ -327,14 +325,13 @@
   <footer class="site-footer">
     <div class="wrap footer-grid">
       <div class="footer-brand">
-        <img src="assets/img/logo.png" alt="不丁科技 Logo" width="30" height="42">
+        <img src="assets/img/logo.png" alt="不丁科技 Logo" width="30" height="42" data-i18n-alt="logoAlt">
         <div><strong data-i18n="footerCompany">上海不丁网络科技有限公司</strong><p data-i18n="footerTagline">软件 · 产品 · 长期主义</p></div>
       </div>
-      <nav class="footer-links" aria-label="页脚导航">
+      <nav class="footer-links" data-i18n-aria-label="footerNavAria" aria-label="页脚导航">
         <a href="#products" data-i18n="navProducts">产品矩阵</a>
         <a href="#platform" data-i18n="navPlatform">平台服务</a>
         <a href="https://products.zhenzhidaole.com/" target="_blank" rel="noopener" data-i18n="footerPortal">产品门户</a>
-        <a href="LICENSE.html">EULA</a>
       </nav>
       <div class="footer-meta">
         <p>© <span id="year">2026</span> <span data-i18n="footerCompany">上海不丁网络科技有限公司</span></p>
