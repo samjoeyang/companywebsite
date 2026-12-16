@@ -1,0 +1,37 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 22 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>03 / DESKTOP APPS</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>桌面产品：本地优先，离线可用</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 450, gap: 40 }}>
+      <Box style={{ width: 880, height: 450, justifyContent: 'space-between' }}>
+        <Box style={{ borderLeft: '3px solid #EB6100', paddingLeft: 20, gap: 4 }}>
+          <Text style={{ fontSize: 20, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>SwitchKit　<span style={{ fontSize: 13, color: '#69707D' }}>macOS 12.7.6+</span></Text>
+          <Text style={{ fontSize: 15, color: '#69707D' }}>菜单栏快捷开关、资源释放与大模型余额查看；默认不联网、不上报。</Text>
+        </Box>
+        <Box style={{ borderLeft: '3px solid #EB6100', paddingLeft: 20, gap: 4 }}>
+          <Text style={{ fontSize: 20, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>unobox　<span style={{ fontSize: 13, color: '#69707D' }}>Win / Mac / Linux</span></Text>
+          <Text style={{ fontSize: 15, color: '#69707D' }}>跨平台私有即时通讯，内置 9 种 AI 模型，三种协议均支持端到端加密。</Text>
+        </Box>
+        <Box style={{ borderLeft: '3px solid #EB6100', paddingLeft: 20, gap: 4 }}>
+          <Text style={{ fontSize: 20, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>UNOEditor　<span style={{ fontSize: 13, color: '#69707D' }}>Win / Mac / Linux</span></Text>
+          <Text style={{ fontSize: 15, color: '#69707D' }}>Markdown 排版主题编辑器，11 套主题，一键复制到公众号，断网可用。</Text>
+        </Box>
+        <Box style={{ borderLeft: '3px solid #EB6100', paddingLeft: 20, gap: 4 }}>
+          <Text style={{ fontSize: 20, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>PDF Studio　<span style={{ fontSize: 13, color: '#69707D' }}>Win / Mac / Linux</span></Text>
+          <Text style={{ fontSize: 15, color: '#69707D' }}>本地 PDF 工作台：合并、重排、签章、水印、文字提取与离线 OCR。</Text>
+        </Box>
+      </Box>
+      <Box style={{ width: 240, height: 450, justifyContent: 'center', alignItems: 'flex-end' }}>
+        <Text style={{ fontSize: 120, fontWeight: 'bold', color: '#EB6100', lineHeight: 1, eaFontFamily: '腾讯体 W7' }}>4</Text>
+        <Text style={{ fontSize: 14, color: '#69707D', letterSpacing: 2, marginTop: 12 }}>DESKTOP APPS</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>13</Text>
+    </Box>
+  </Box>
+</Slide>

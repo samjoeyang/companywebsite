@@ -1,0 +1,16 @@
+<Slide style={{ width: 1280, height: 720, padding: 0, background: '#141A23', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ flexDirection: 'row', width: 1280, height: 720 }}>
+    <Box style={{ width: 190, height: 720, justifyContent: 'center', alignItems: 'center' }}>
+      <Text style={{ fontSize: 120, fontWeight: 'bold', color: '#EB6100', eaFontFamily: '腾讯体 W7' }}>02</Text>
+    </Box>
+    <Box style={{ width: 8, height: 720, background: '#EB6100' }} />
+    <Box style={{ width: 660, height: 720, justifyContent: 'center', paddingLeft: 60, gap: 22 }}>
+      <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>核心能力</Text>
+      <Text style={{ fontSize: 15, color: '#A9B2C0', letterSpacing: 6 }}>CORE CAPABILITIES</Text>
+      <Text style={{ fontSize: 17, color: '#A9B2C0', lineHeight: 1.6 }}>让技术落地，也让品牌被 AI 看见。<br />从 GEO 到企业系统，交付能长期使用的结果。</Text>
+    </Box>
+    <Box style={{ width: 422, height: 720, justifyContent: 'flex-start', alignItems: 'flex-end', paddingTop: 60, paddingRight: 60 }}>
+      <Image src="assets/logo.png" style={{ width: 120, height: 168, objectFit: 'contain' }} />
+    </Box>
+  </Box>
+</Slide>

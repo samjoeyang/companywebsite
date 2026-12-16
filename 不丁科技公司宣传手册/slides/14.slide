@@ -1,0 +1,31 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 20 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>03 / WEB APPS</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>网页应用：打开浏览器就能用</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 470, gap: 60 }}>
+      <Box style={{ width: 550, height: 470, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 15, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>01</span>　司法资源工具 <span style={{ color: '#69707D', fontSize: 13 }}>律师·公证·司法鉴定查询与测算</span></Text>
+        <Text style={{ fontSize: 15, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>02</span>　旅途 · 旅游行程规划 <span style={{ color: '#69707D', fontSize: 13 }}>多行程与 PDF 行程单</span></Text>
+        <Text style={{ fontSize: 15, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>03</span>　会议签到系统 <span style={{ color: '#69707D', fontSize: 13 }}>扫码 / 手写签名签到</span></Text>
+        <Text style={{ fontSize: 15, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>04</span>　家庭网络诊断专家 V2 <span style={{ color: '#69707D', fontSize: 13 }}>延迟·DNS·IPv6 诊断</span></Text>
+        <Text style={{ fontSize: 15, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>05</span>　Excel 处理工具 <span style={{ color: '#69707D', fontSize: 13 }}>在线表格处理</span></Text>
+        <Text style={{ fontSize: 15, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>06</span>　视频播放器 <span style={{ color: '#69707D', fontSize: 13 }}>常用播放控制</span></Text>
+      </Box>
+      <Box style={{ width: 550, height: 470, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 15, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>07</span>　美食评价生成器 <span style={{ color: '#69707D', fontSize: 13 }}>可分享的评价卡片</span></Text>
+        <Text style={{ fontSize: 15, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>08</span>　电子书阅读器 <span style={{ color: '#69707D', fontSize: 13 }}>多格式在线阅读</span></Text>
+        <Text style={{ fontSize: 15, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>09</span>　KidKit 学习小工具 <span style={{ color: '#69707D', fontSize: 13 }}>笔顺·打字·识典</span></Text>
+        <Text style={{ fontSize: 15, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>10</span>　短链生成器 <span style={{ color: '#69707D', fontSize: 13 }}>一键生成安全短链接</span></Text>
+        <Text style={{ fontSize: 15, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>11</span>　KV 管理后台 <span style={{ color: '#69707D', fontSize: 13 }}>Cloudflare KV 键值管理</span></Text>
+        <Text style={{ fontSize: 13, color: '#69707D', lineHeight: 1.6 }}>状态口径来自产品门户（2026-12）：部分已上线，部分为可直接打开的静态应用。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>14</Text>
+    </Box>
+  </Box>
+</Slide>

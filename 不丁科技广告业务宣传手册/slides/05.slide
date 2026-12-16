@@ -1,0 +1,27 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 18 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>01 / SERVICE OVERVIEW</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>七项服务，一条完整链路</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 360, gap: 64 }}>
+      <Box style={{ width: 360, height: 360, justifyContent: 'center', gap: 20 }}>
+        <Text style={{ fontSize: 24, color: '#1B2029', lineHeight: 1.4, eaFontFamily: '腾讯体 W7' }}>创意、物料、现场、传播，不拆给几家供应商来回对接。</Text>
+        <Text style={{ fontSize: 16, color: '#69707D', lineHeight: 1.7 }}>同一支团队从策略开始，负责到物料交付、现场执行与线上持续推广。</Text>
+      </Box>
+      <Box style={{ width: 736, height: 360, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 16, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>01</span>　广告设计　<span style={{ color: '#69707D', fontSize: 14 }}>品牌视觉与传播物料</span></Text>
+        <Text style={{ fontSize: 16, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>02</span>　印刷制作　<span style={{ color: '#69707D', fontSize: 14 }}>从印前校对到成品验收</span></Text>
+        <Text style={{ fontSize: 16, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>03</span>　会务会展　<span style={{ color: '#69707D', fontSize: 14 }}>策划、搭建与现场执行</span></Text>
+        <Text style={{ fontSize: 16, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>04</span>　业务推广　<span style={{ color: '#69707D', fontSize: 14 }}>线上线下协同获客</span></Text>
+        <Text style={{ fontSize: 16, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>05</span>　互联网推广　<span style={{ color: '#69707D', fontSize: 14 }}>全渠道触达与转化</span></Text>
+        <Text style={{ fontSize: 16, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>06</span>　SEO 优化推广　<span style={{ color: '#69707D', fontSize: 14 }}>被搜索引擎稳定找到</span></Text>
+        <Text style={{ fontSize: 16, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>07</span>　GEO 推广　<span style={{ color: '#69707D', fontSize: 14 }}>成为 AI 引用的答案</span></Text>
+      </Box>
+    </Box>
+    <Box style={{ width: 1160, height: 80, background: '#EB6100', justifyContent: 'center', paddingLeft: 30 }}>
+      <Text style={{ fontSize: 20, color: '#FFFFFF', eaFontFamily: '腾讯体 W7' }}>从「被看见」到「被找到」，再到「被信任」。贯穿始终的是同一套品牌表达。</Text>
+    </Box>
+  </Box>
+</Slide>

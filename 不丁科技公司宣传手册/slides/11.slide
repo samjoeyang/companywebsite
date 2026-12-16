@@ -1,0 +1,26 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 22 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>02 / IP ENFORCEMENT</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>知识产权维权，全链路 AI 化</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 450, gap: 50 }}>
+      <Box style={{ width: 680, height: 450, justifyContent: 'space-between' }}>
+        <Box><Text style={{ fontSize: 16, color: '#EB6100', fontWeight: 'bold' }}>成本评估 · 1</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>诉讼费用计算器</Text></Box>
+        <Box><Text style={{ fontSize: 16, color: '#EB6100', fontWeight: 'bold' }}>确权与监测 · 2</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>权利核查与监测 · 侵权线索发现</Text></Box>
+        <Box><Text style={{ fontSize: 16, color: '#EB6100', fontWeight: 'bold' }}>研判与取证 · 3</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>线索研判 · 侵权比对与风险评估 · 取证固证助手</Text></Box>
+        <Box><Text style={{ fontSize: 16, color: '#EB6100', fontWeight: 'bold' }}>投诉与救济 · 8</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>平台投诉方案 · 电商平台投诉 · 行政保护维权 · 民事诉讼 · 刑事报案 · 裁判执行与监测 · 跨境维权 · 法言法语翻译器</Text></Box>
+      </Box>
+      <Box style={{ width: 430, height: 450, justifyContent: 'center', gap: 12, borderLeft: '1px solid #E6E2DB', paddingLeft: 40 }}>
+        <Text style={{ fontSize: 20, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>一条可执行的维权链路</Text>
+        <Text style={{ fontSize: 15, color: '#69707D', lineHeight: 1.7 }}>确权监测 → 线索研判 → 比对评估 → 取证固证 → 平台投诉 → 行政 / 民刑救济 → 执行与复发监测</Text>
+        <Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.6 }}>14 个法律与维权 Skill 可直接安装到 WorkBuddy，为维权一线提速。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>11</Text>
+    </Box>
+  </Box>
+</Slide>

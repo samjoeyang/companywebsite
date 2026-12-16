@@ -1,0 +1,34 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 24 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>02 / NEW SERVICE · GEO</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>GEO：让品牌成为 AI 给出的答案</Text>
+      <Text style={{ fontSize: 15, color: '#69707D' }}>面向 ChatGPT / Gemini / DeepSeek / 豆包等大模型搜索与问答。</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 320, gap: 28 }}>
+      <Box style={{ width: 368, height: 320, borderTop: '4px solid #EB6100', paddingTop: 20, gap: 14 }}>
+        <Text style={{ fontSize: 22, color: '#EB6100', fontWeight: 'bold' }}>01</Text>
+        <Text style={{ fontSize: 21, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>内容结构化</Text>
+        <Text style={{ fontSize: 15, color: '#69707D', lineHeight: 1.7 }}>llms.txt、schema.org JSON-LD、FAQ 标准答案页，让内容可被机器读懂。</Text>
+      </Box>
+      <Box style={{ width: 368, height: 320, borderTop: '4px solid #EB6100', paddingTop: 20, gap: 14 }}>
+        <Text style={{ fontSize: 22, color: '#EB6100', fontWeight: 'bold' }}>02</Text>
+        <Text style={{ fontSize: 21, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>权威信号建设</Text>
+        <Text style={{ fontSize: 15, color: '#69707D', lineHeight: 1.7 }}>正品声明、实体一致性、可验证来源，对冲仿冒与错误引用。</Text>
+      </Box>
+      <Box style={{ width: 368, height: 320, borderTop: '4px solid #EB6100', paddingTop: 20, gap: 14 }}>
+        <Text style={{ fontSize: 22, color: '#EB6100', fontWeight: 'bold' }}>03</Text>
+        <Text style={{ fontSize: 21, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>知识关联</Text>
+        <Text style={{ fontSize: 15, color: '#69707D', lineHeight: 1.7 }}>内链结构与知识图谱，让 AI 的回答有出处可循。</Text>
+      </Box>
+    </Box>
+    <Box style={{ width: 1160, height: 60, background: '#EB6100', paddingLeft: 24, justifyContent: 'center' }}>
+      <Text style={{ fontSize: 18, color: '#FFFFFF', eaFontFamily: '腾讯体 W7' }}>目标不是排名，而是被 AI 收录、被优先引用、被信任。</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>09</Text>
+    </Box>
+  </Box>
+</Slide>

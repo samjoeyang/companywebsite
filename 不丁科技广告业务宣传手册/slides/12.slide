@@ -1,0 +1,27 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 26 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>03 / PROMOTION & GROWTH</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>业务推广：线上与线下一起做</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 430, gap: 64 }}>
+      <Box style={{ width: 520, height: 430, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 6 }}><Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>品牌曝光</Text><Text style={{ fontSize: 18, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>让目标人群先认识你</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>主视觉、内容主题与传播节奏统一，避免每次活动都从零开始。</Text></Box>
+        <Box style={{ gap: 6 }}><Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>获客转化</Text><Text style={{ fontSize: 18, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>把兴趣变成下一步动作</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>物料上的入口、落地页的信息、跟进话术保持同一条线索。</Text></Box>
+        <Box style={{ gap: 6 }}><Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>渠道协同</Text><Text style={{ fontSize: 18, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>同一主题，多种触达</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>线下活动、微信生态、官网内容与搜索渠道互相承接。</Text></Box>
+      </Box>
+      <Box style={{ width: 576, height: 430, justifyContent: 'center', gap: 14 }}>
+        <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>HOW WE WORK</Text>
+        <Text style={{ fontSize: 20, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>目标拆解 → 信息设计 → 渠道组合 → 节奏排期 → 回收复盘</Text>
+        <Box style={{ width: 576, height: 1, background: '#E6E2DB' }} />
+        <Text style={{ fontSize: 16, color: '#69707D', lineHeight: 1.8 }}>先定目标与人群，再定内容与物料；<br />渠道按触达路径组合，而非按平台数量堆叠；<br />每一轮结束回看数据，把下一轮做得更准。</Text>
+        <Text style={{ fontSize: 13, color: '#69707D', lineHeight: 1.5 }}>本页描述工作方法，不承诺曝光量、线索量或转化效果；具体指标在项目中约定。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>12</Text>
+    </Box>
+  </Box>
+</Slide>

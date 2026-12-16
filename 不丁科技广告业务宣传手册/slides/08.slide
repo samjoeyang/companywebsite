@@ -1,0 +1,41 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 26 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>02 / CREATIVE & PRODUCTION</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>广告设计：从品牌到每一次触达</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 430, gap: 64 }}>
+      <Box style={{ width: 380, height: 430, justifyContent: 'center', gap: 20 }}>
+        <Text style={{ fontSize: 24, color: '#1B2029', lineHeight: 1.4, eaFontFamily: '腾讯体 W7' }}>一套视觉口径，<br />用在所有需要被看见的地方。</Text>
+        <Text style={{ fontSize: 16, color: '#69707D', lineHeight: 1.7 }}>从基础规范到日常物料，设计不只是好看，更要让信息在几秒内被读懂。</Text>
+      </Box>
+      <Box style={{ width: 716, height: 430, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 6 }}>
+          <Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>01 / 品牌基础</Text>
+          <Text style={{ fontSize: 18, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>标志规范 · 色彩与字体 · 视觉识别延展</Text>
+          <Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>统一品牌在不同场景中的基本表达。</Text>
+        </Box>
+        <Box style={{ gap: 6 }}>
+          <Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>02 / 传播物料</Text>
+          <Text style={{ fontSize: 18, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>海报 · 画册 · 折页 · 易拉宝 · 展板 · 演示文稿</Text>
+          <Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>为销售、展会、门店与会议提供成套内容。</Text>
+        </Box>
+        <Box style={{ gap: 6 }}>
+          <Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>03 / 数字视觉</Text>
+          <Text style={{ fontSize: 18, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>公众号长图 · H5 页面 · 社媒配图 · 封面</Text>
+          <Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>适配线上传播尺寸，与线下物料保持同一语气。</Text>
+        </Box>
+        <Box style={{ gap: 6 }}>
+          <Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>04 / 交付方式</Text>
+          <Text style={{ fontSize: 18, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>源文件 · 印刷稿 · 多尺寸导出 · 使用规范</Text>
+          <Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>交付可继续编辑与复用的文件，而非一次性图片。</Text>
+        </Box>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>08</Text>
+    </Box>
+  </Box>
+</Slide>

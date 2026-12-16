@@ -1,0 +1,33 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 26 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>02 / DELIVERY</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>从需求到上线，再到长期可用</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 440, gap: 56 }}>
+      <Box style={{ width: 340, height: 440, justifyContent: 'center', gap: 18 }}>
+        <Text style={{ fontSize: 26, color: '#1B2029', lineHeight: 1.4, eaFontFamily: '腾讯体 W7' }}>交付不是一次上线，而是一段持续可用的生命周期。</Text>
+        <Text style={{ fontSize: 15, color: '#69707D', lineHeight: 1.7 }}>把大模型、智能体、业务系统与移动触点接在一起，让投入落到真实流程。</Text>
+      </Box>
+      <Box style={{ width: 764, height: 440, justifyContent: 'space-between', borderLeft: '1px solid #E6E2DB', paddingLeft: 44 }}>
+        <Box style={{ gap: 6 }}>
+          <Text style={{ fontSize: 20, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>AI 原生软件定制</Text>
+          <Text style={{ fontSize: 15, color: '#69707D', lineHeight: 1.6 }}>需求梳理、原型、开发到上线全链路交付，打通大模型、智能体与既有业务系统。</Text>
+        </Box>
+        <Box style={{ gap: 6 }}>
+          <Text style={{ fontSize: 20, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>微信生态 · 小程序 · H5</Text>
+          <Text style={{ fontSize: 15, color: '#69707D', lineHeight: 1.6 }}>公众号、小程序、H5 营销与移动端体验一体化交付，接入 AI 客服与内容生成。</Text>
+        </Box>
+        <Box style={{ gap: 6 }}>
+          <Text style={{ fontSize: 20, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>数据智能与洞察</Text>
+          <Text style={{ fontSize: 15, color: '#69707D', lineHeight: 1.6 }}>采集、清洗、建模与可视化，结合 AI 分析，把分散数据变成可执行的业务判断。</Text>
+        </Box>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>10</Text>
+    </Box>
+  </Box>
+</Slide>

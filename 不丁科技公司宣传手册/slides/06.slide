@@ -1,0 +1,36 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#141A23', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 24 }}>
+    <Box style={{ gap: 10 }}>
+      <Text style={{ fontSize: 13, color: '#FF9138', letterSpacing: 3 }}>OUR PRINCIPLES</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>四条做事原则</Text>
+      <Box style={{ width: 1160, height: 1, background: '#2B3442' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 400, gap: 60 }}>
+      <Box style={{ width: 550, height: 400, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 8 }}>
+          <Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>01 / LOCAL FIRST</Text>
+          <Text style={{ fontSize: 24, color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>本地优先</Text>
+          <Text style={{ fontSize: 15, color: '#A9B2C0', lineHeight: 1.6 }}>文件在本机处理，默认不上传；桌面产品离线也能完成核心工作。</Text>
+        </Box>
+        <Box style={{ gap: 8 }}>
+          <Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>02 / DATA SOVEREIGNTY</Text>
+          <Text style={{ fontSize: 24, color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>数据主权</Text>
+          <Text style={{ fontSize: 15, color: '#A9B2C0', lineHeight: 1.6 }}>自建存储与端到端加密可选，数据归属始终清晰。</Text>
+        </Box>
+      </Box>
+      <Box style={{ width: 550, height: 400, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 8 }}>
+          <Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>03 / LONG-TERM</Text>
+          <Text style={{ fontSize: 24, color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>长期主义</Text>
+          <Text style={{ fontSize: 15, color: '#A9B2C0', lineHeight: 1.6 }}>产品持续维护，按年迭代，不追求一次性交付。</Text>
+        </Box>
+        <Box style={{ gap: 8 }}>
+          <Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>04 / AI NATIVE</Text>
+          <Text style={{ fontSize: 24, color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>AI 原生</Text>
+          <Text style={{ fontSize: 15, color: '#A9B2C0', lineHeight: 1.6 }}>从需求设计阶段就把大模型与智能体纳入业务链路。</Text>
+        </Box>
+      </Box>
+    </Box>
+    <Text style={{ fontSize: 15, color: '#A9B2C0', letterSpacing: 1 }}>不是口号，是产品默认设置与交付验收的一部分。</Text>
+  </Box>
+</Slide>

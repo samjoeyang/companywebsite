@@ -1,0 +1,16 @@
+<Slide style={{ width: 1280, height: 720, padding: 0, background: '#141A23', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ flexDirection: 'row', width: 1280, height: 720 }}>
+    <Box style={{ width: 190, height: 720, justifyContent: 'center', alignItems: 'center' }}>
+      <Text style={{ fontSize: 120, fontWeight: 'bold', color: '#EB6100', eaFontFamily: '腾讯体 W7' }}>01</Text>
+    </Box>
+    <Box style={{ width: 8, height: 720, background: '#EB6100' }} />
+    <Box style={{ width: 660, height: 720, justifyContent: 'center', paddingLeft: 60, gap: 22 }}>
+      <Text style={{ fontSize: 56, fontWeight: 'bold', color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>公司概况</Text>
+      <Text style={{ fontSize: 15, color: '#A9B2C0', letterSpacing: 6 }}>COMPANY PROFILE</Text>
+      <Text style={{ fontSize: 17, color: '#A9B2C0', lineHeight: 1.6 }}>一家做了十年的独立产品团队。<br />把想法写成代码，把代码做成长期可用的产品。</Text>
+    </Box>
+    <Box style={{ width: 422, height: 720, justifyContent: 'flex-start', alignItems: 'flex-end', paddingTop: 60, paddingRight: 60 }}>
+      <Image src="assets/logo.png" style={{ width: 120, height: 168, objectFit: 'contain' }} />
+    </Box>
+  </Box>
+</Slide>

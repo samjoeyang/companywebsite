@@ -1,0 +1,33 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 26 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>01 / COMPANY PROFILE</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>一家做了十年的独立产品团队</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 430, gap: 56 }}>
+      <Box style={{ width: 400, height: 430, justifyContent: 'space-between' }}>
+        <Box>
+          <Text style={{ fontSize: 88, fontWeight: 'bold', color: '#EB6100', lineHeight: 1, eaFontFamily: '腾讯体 W7' }}>2016</Text>
+          <Text style={{ fontSize: 15, color: '#69707D', marginTop: 8 }}>公司成立于上海（团队始于 2014）</Text>
+        </Box>
+        <Box style={{ flexDirection: 'row', gap: 44, alignItems: 'flex-end' }}>
+          <Box><Text style={{ fontSize: 64, fontWeight: 'bold', color: '#1B2029', lineHeight: 1, eaFontFamily: '腾讯体 W7' }}>11</Text><Text style={{ fontSize: 14, color: '#69707D', marginTop: 8 }}>网页应用</Text></Box>
+          <Box><Text style={{ fontSize: 64, fontWeight: 'bold', color: '#1B2029', lineHeight: 1, eaFontFamily: '腾讯体 W7' }}>4</Text><Text style={{ fontSize: 14, color: '#69707D', marginTop: 8 }}>桌面产品</Text></Box>
+          <Box><Text style={{ fontSize: 64, fontWeight: 'bold', color: '#1B2029', lineHeight: 1, eaFontFamily: '腾讯体 W7' }}>23</Text><Text style={{ fontSize: 14, color: '#69707D', marginTop: 8 }}>AI Skill</Text></Box>
+        </Box>
+      </Box>
+      <Box style={{ width: 704, height: 430, justifyContent: 'center', gap: 18 }}>
+        <Text style={{ fontSize: 16, color: '#1B2029', lineHeight: 1.6 }}><span style={{ fontWeight: 'bold' }}>公司全称</span>　上海不丁网络科技有限公司（不丁科技 / UNO Tech）</Text>
+        <Text style={{ fontSize: 16, color: '#1B2029', lineHeight: 1.6 }}><span style={{ fontWeight: 'bold' }}>官网域名</span>　www.zhenzhidaole.com · www.unordinary.cn</Text>
+        <Text style={{ fontSize: 16, color: '#1B2029', lineHeight: 1.6 }}><span style={{ fontWeight: 'bold' }}>产品入口</span>　products.zhenzhidaole.com</Text>
+        <Text style={{ fontSize: 16, color: '#1B2029', lineHeight: 1.6 }}><span style={{ fontWeight: 'bold' }}>备案信息</span>　沪ICP备16026029号-2 · 沪公网安备31010402005648号</Text>
+        <Text style={{ fontSize: 13, color: '#69707D', lineHeight: 1.5 }}>产品数量来自不丁科技产品门户，统计截至 2026 年 12 月。数字代表已收录，不代表单一客户部署规模。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>04</Text>
+    </Box>
+  </Box>
+</Slide>

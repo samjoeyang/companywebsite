@@ -1,0 +1,28 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 20 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>03 / PROMOTION & GROWTH</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>GEO 推广：成为 AI 给出的答案</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Text style={{ fontSize: 17, color: '#69707D', lineHeight: 1.6 }}>用户不再只输入关键词，而是直接向大模型提问。GEO 让品牌在 ChatGPT、豆包、DeepSeek 等搜索与问答中，更容易被收录、被引用、被信任。</Text>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 300, gap: 24 }}>
+      <Box style={{ width: 370, height: 300, background: '#141A23', padding: 28, gap: 14, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 8 }}><Text style={{ fontSize: 12, color: '#FF9138', letterSpacing: 3 }}>01 / STRUCTURE</Text><Text style={{ fontSize: 24, color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>内容结构化</Text></Box>
+        <Text style={{ fontSize: 15, color: '#A9B2C0', lineHeight: 1.6 }}>把产品、服务与观点整理成清晰、可抽取的事实与问答，而不是零散的宣传语。</Text>
+      </Box>
+      <Box style={{ width: 370, height: 300, background: '#141A23', padding: 28, gap: 14, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 8 }}><Text style={{ fontSize: 12, color: '#FF9138', letterSpacing: 3 }}>02 / AUTHORITY</Text><Text style={{ fontSize: 24, color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>权威信号建设</Text></Box>
+        <Text style={{ fontSize: 15, color: '#A9B2C0', lineHeight: 1.6 }}>补充可核验的来源、出处与时间信息，让内容在 AI 判断可信度时有据可依。</Text>
+      </Box>
+      <Box style={{ width: 372, height: 300, background: '#141A23', padding: 28, gap: 14, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 8 }}><Text style={{ fontSize: 12, color: '#FF9138', letterSpacing: 3 }}>03 / CONNECTION</Text><Text style={{ fontSize: 24, color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>知识关联</Text></Box>
+        <Text style={{ fontSize: 15, color: '#A9B2C0', lineHeight: 1.6 }}>围绕品牌与业务建立互相印证的内容网络，让 AI 更容易形成完整认知。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between', alignItems: 'center' }}>
+      <Text style={{ fontSize: 17, color: '#EB6100', eaFontFamily: '腾讯体 W7' }}>SEO 解决「被搜到」，GEO 解决「被 AI 说出来」。</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>15</Text>
+    </Box>
+  </Box>
+</Slide>

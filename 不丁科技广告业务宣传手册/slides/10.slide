@@ -1,0 +1,27 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 26 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>02 / CREATIVE & PRODUCTION</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>会务会展：从策划到现场</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 430, gap: 64 }}>
+      <Box style={{ width: 540, height: 430, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 6 }}><Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>01 / 策划</Text><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>主题、流程与内容</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>明确活动目标、受众与议程，形成可执行的流程表。</Text></Box>
+        <Box style={{ gap: 6 }}><Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>02 / 视觉与展台</Text><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>主视觉与空间设计</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>主 KV、导视、展台结构与尺寸图，提前确认搭建条件。</Text></Box>
+        <Box style={{ gap: 6 }}><Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>03 / 物料制作</Text><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>现场需要的一切</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>背景板、指示牌、桌牌、资料、礼品与签到物料成套制作。</Text></Box>
+        <Box style={{ gap: 6 }}><Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>04 / 现场执行</Text><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>搭建、彩排与值守</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>进场协调、搭建验收、流程彩排、现场支持与撤场清点。</Text></Box>
+      </Box>
+      <Box style={{ width: 556, height: 430, justifyContent: 'center', gap: 24 }}>
+        <Text style={{ fontSize: 28, color: '#1B2029', lineHeight: 1.45, eaFontFamily: '腾讯体 W7' }}>活动当天没有<br />「差不多就行」。</Text>
+        <Text style={{ fontSize: 16, color: '#69707D', lineHeight: 1.8 }}>流程表、物料清单、责任人、时间节点，提前对齐到每一个环节。<br /><br />现场出现临时调整时，有人当场判断、当场处理。</Text>
+        <Box style={{ width: 160, height: 1, background: '#EB6100' }} />
+        <Text style={{ fontSize: 15, color: '#EB6100', letterSpacing: 1 }}>适用于发布会、展会、论坛、年会与内部会议</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>10</Text>
+    </Box>
+  </Box>
+</Slide>

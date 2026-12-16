@@ -1,0 +1,35 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 26 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>04 / HOW WE WORK TOGETHER</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>一次合作，怎么推进</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 370, gap: 20 }}>
+      <Box style={{ width: 216, height: 370, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 8 }}><Text style={{ fontSize: 40, fontWeight: 'bold', color: '#EB6100', lineHeight: 1, eaFontFamily: '腾讯体 W7' }}>01</Text><Box style={{ width: 40, height: 2, background: '#EB6100' }} /><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>需求沟通</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.55 }}>目标、受众、场景、时间与预算边界。</Text></Box>
+        <Text style={{ fontSize: 13, color: '#69707D' }}>明确问题</Text>
+      </Box>
+      <Box style={{ width: 216, height: 370, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 8 }}><Text style={{ fontSize: 40, fontWeight: 'bold', color: '#EB6100', lineHeight: 1, eaFontFamily: '腾讯体 W7' }}>02</Text><Box style={{ width: 40, height: 2, background: '#EB6100' }} /><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>策略提案</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.55 }}>主题、信息结构、渠道组合与执行计划。</Text></Box>
+        <Text style={{ fontSize: 13, color: '#69707D' }}>确认方向</Text>
+      </Box>
+      <Box style={{ width: 216, height: 370, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 8 }}><Text style={{ fontSize: 40, fontWeight: 'bold', color: '#EB6100', lineHeight: 1, eaFontFamily: '腾讯体 W7' }}>03</Text><Box style={{ width: 40, height: 2, background: '#EB6100' }} /><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>创意制作</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.55 }}>设计、文案、打样与内容生产同步推进。</Text></Box>
+        <Text style={{ fontSize: 13, color: '#69707D' }}>产出物料</Text>
+      </Box>
+      <Box style={{ width: 216, height: 370, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 8 }}><Text style={{ fontSize: 40, fontWeight: 'bold', color: '#EB6100', lineHeight: 1, eaFontFamily: '腾讯体 W7' }}>04</Text><Box style={{ width: 40, height: 2, background: '#EB6100' }} /><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>执行落地</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.55 }}>印刷交付、现场搭建、上线推广按计划进行。</Text></Box>
+        <Text style={{ fontSize: 13, color: '#69707D' }}>按时到位</Text>
+      </Box>
+      <Box style={{ width: 216, height: 370, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 8 }}><Text style={{ fontSize: 40, fontWeight: 'bold', color: '#EB6100', lineHeight: 1, eaFontFamily: '腾讯体 W7' }}>05</Text><Box style={{ width: 40, height: 2, background: '#EB6100' }} /><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>复盘优化</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.55 }}>按约定口径回看过程与数据，更新下一轮。</Text></Box>
+        <Text style={{ fontSize: 13, color: '#69707D' }}>持续迭代</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 96, background: '#141A23', paddingLeft: 30, alignItems: 'center', justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 17, color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>每个阶段有明确的交付物与确认节点，不做「做完才知道」的项目。</Text>
+      <Text style={{ fontSize: 13, color: '#A9B2C0', marginRight: 30 }}>17</Text>
+    </Box>
+  </Box>
+</Slide>

@@ -1,0 +1,26 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 20 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>04 / UNO ECP</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>UNO ECP：人、货、场、案一体化</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 450, gap: 50 }}>
+      <Box style={{ width: 360, height: 450, justifyContent: 'center', gap: 20 }}>
+        <Text style={{ fontSize: 25, color: '#1B2029', lineHeight: 1.45, eaFontFamily: '腾讯体 W7' }}>面向连锁零售与知识产权法律服务的企业综合管理云平台。</Text>
+        <Text style={{ fontSize: 15, color: '#69707D', lineHeight: 1.7 }}>把人力、供应链、案件与协同放进同一套系统，覆盖总部、门店与法务一线。</Text>
+        <Text style={{ fontSize: 14, color: '#EB6100', lineHeight: 1.6 }}>16 个自研业务模块 · 多租户数据隔离 · 8 种界面语言</Text>
+      </Box>
+      <Box style={{ width: 750, height: 450, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 4 }}><Text style={{ fontSize: 18, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>人 · 组织与人力</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.6 }}>员工档案、考勤、薪酬、借调调店、绩效、入离职申报</Text></Box>
+        <Box style={{ gap: 4 }}><Text style={{ fontSize: 18, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>货 · 供应链与订单</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.6 }}>商品与 SKU、供应商、库存、出入库、订单与审批流</Text></Box>
+        <Box style={{ gap: 4 }}><Text style={{ fontSize: 18, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>案 · 法务与案件</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.6 }}>案件、当事人、费用收支、提成、全文检索、案件时间轴</Text></Box>
+        <Box style={{ gap: 4 }}><Text style={{ fontSize: 18, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>场 · 协同与平台</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.6 }}>线索采集、文档模板、通知分发、即时通讯、系统监控</Text></Box>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>18</Text>
+    </Box>
+  </Box>
+</Slide>

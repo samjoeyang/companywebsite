@@ -1,0 +1,27 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ flexDirection: 'row', width: '100%', height: '100%', justifyContent: 'space-between' }}>
+    <Box style={{ width: 760, height: '100%', justifyContent: 'space-between' }}>
+      <Box style={{ flexDirection: 'row', alignItems: 'center', gap: 12 }}>
+        <Box style={{ width: 10, height: 10, background: '#EB6100', borderRadius: 5 }} />
+        <Text style={{ fontSize: 15, color: '#69707D', letterSpacing: 3 }}>UNO TECH · SHANGHAI</Text>
+      </Box>
+      <Box style={{ gap: 22 }}>
+        <Text style={{ fontSize: 64, fontWeight: 'bold', color: '#1B2029', lineHeight: 1.18, eaFontFamily: '腾讯体 W7' }}>
+          把复杂的技术，<br />做成好用的产品。
+        </Text>
+        <Text style={{ fontSize: 17, color: '#69707D', lineHeight: 1.6 }}>
+          从企业信息化到知识产权工具，从 AI 原生开发到 GEO 搜索优化。<br />
+          我们写代码，也打磨体验；做交付，更做长期可用、也更容易被 AI 找到的产品。
+        </Text>
+      </Box>
+      <Box style={{ gap: 14 }}>
+        <Box style={{ width: 300, height: 1, background: '#E6E2DB' }} />
+        <Text style={{ fontSize: 15, color: '#1B2029', letterSpacing: 1 }}>2016 年成立 · 上海 · 独立产品团队</Text>
+        <Text style={{ fontSize: 14, color: '#69707D', letterSpacing: 2 }}>11 WEB APPS · 4 DESKTOP APPS · 23 AI SKILLS</Text>
+      </Box>
+    </Box>
+    <Box style={{ width: 240, height: '100%', alignItems: 'flex-end', justifyContent: 'flex-start' }}>
+      <Image src="assets/logo.png" style={{ width: 180, height: 250, objectFit: 'contain' }} />
+    </Box>
+  </Box>
+</Slide>

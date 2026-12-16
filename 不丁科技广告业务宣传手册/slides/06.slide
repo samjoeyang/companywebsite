@@ -1,0 +1,36 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#141A23', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 24 }}>
+    <Box style={{ gap: 10 }}>
+      <Text style={{ fontSize: 13, color: '#FF9138', letterSpacing: 3 }}>OUR PRINCIPLES</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>四条做事原则</Text>
+      <Box style={{ width: 1160, height: 1, background: '#2B3442' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 400, gap: 60 }}>
+      <Box style={{ width: 550, height: 400, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 8 }}>
+          <Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>01 / STRATEGY FIRST</Text>
+          <Text style={{ fontSize: 24, color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>策略先行</Text>
+          <Text style={{ fontSize: 15, color: '#A9B2C0', lineHeight: 1.6 }}>先明确对谁说、说什么、在哪里说，再决定物料与渠道。</Text>
+        </Box>
+        <Box style={{ gap: 8 }}>
+          <Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>02 / MAKE IT REAL</Text>
+          <Text style={{ fontSize: 24, color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>创意落地</Text>
+          <Text style={{ fontSize: 15, color: '#A9B2C0', lineHeight: 1.6 }}>设计稿要能变成成品，方案要能在现场跑得通。</Text>
+        </Box>
+      </Box>
+      <Box style={{ width: 550, height: 400, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 8 }}>
+          <Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>03 / ONE TEAM</Text>
+          <Text style={{ fontSize: 24, color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>一体交付</Text>
+          <Text style={{ fontSize: 15, color: '#A9B2C0', lineHeight: 1.6 }}>创意、制作、执行与推广由同一团队衔接，口径一致、责任清晰。</Text>
+        </Box>
+        <Box style={{ gap: 8 }}>
+          <Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>04 / KEEP IMPROVING</Text>
+          <Text style={{ fontSize: 24, color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>持续优化</Text>
+          <Text style={{ fontSize: 15, color: '#A9B2C0', lineHeight: 1.6 }}>上线不是终点。内容与投放按反馈迭代，SEO 与 GEO 长期维护。</Text>
+        </Box>
+      </Box>
+    </Box>
+    <Text style={{ fontSize: 15, color: '#A9B2C0', letterSpacing: 1 }}>不追求一次性的热闹，追求能被持续看见的品牌表达。</Text>
+  </Box>
+</Slide>

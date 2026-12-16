@@ -1,0 +1,26 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 26 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>03 / PROMOTION & GROWTH</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>SEO 优化推广：被稳定搜索到</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 430, gap: 64 }}>
+      <Box style={{ width: 520, height: 430, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 6 }}><Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>STEP 01</Text><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>关键词与内容</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>从用户真实提问出发，梳理主题、词表与内容结构。</Text></Box>
+        <Box style={{ gap: 6 }}><Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>STEP 02</Text><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>结构与收录</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>整理页面层级、标题与内链，让重要内容更容易被抓取和理解。</Text></Box>
+        <Box style={{ gap: 6 }}><Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>STEP 03</Text><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>持续迭代</Text><Text style={{ fontSize: 14, color: '#69707D', lineHeight: 1.5 }}>按收录与访问反馈更新内容，逐步补齐主题覆盖。</Text></Box>
+      </Box>
+      <Box style={{ width: 576, height: 430, justifyContent: 'center', gap: 24 }}>
+        <Text style={{ fontSize: 28, color: '#1B2029', lineHeight: 1.45, eaFontFamily: '腾讯体 W7' }}>SEO 不是一次性上线，<br />而是长期的内容资产。</Text>
+        <Text style={{ fontSize: 16, color: '#69707D', lineHeight: 1.8 }}>我们写清楚用户要找什么，再把答案组织成搜索引擎能读懂的结构。<br /><br />内容留在你的域名下，长期可用、可复用。</Text>
+        <Box style={{ width: 160, height: 1, background: '#EB6100' }} />
+        <Text style={{ fontSize: 13, color: '#69707D', lineHeight: 1.5 }}>不承诺固定排名或短期流量数字；搜索结果受平台算法与外部竞争影响，按阶段复盘调整。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>14</Text>
+    </Box>
+  </Box>
+</Slide>

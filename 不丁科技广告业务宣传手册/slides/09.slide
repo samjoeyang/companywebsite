@@ -1,0 +1,34 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 26 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>02 / CREATIVE & PRODUCTION</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>印刷制作：把文件变成成品</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 430, gap: 64 }}>
+      <Box style={{ width: 540, height: 430, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 4 }}><Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>STEP 01</Text><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>印前校对</Text><Text style={{ fontSize: 14, color: '#69707D' }}>尺寸、色彩模式、出血、文字与图片逐项检查。</Text></Box>
+        <Box style={{ gap: 4 }}><Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>STEP 02</Text><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>打样确认</Text><Text style={{ fontSize: 14, color: '#69707D' }}>先出样确认颜色与材质，再进入批量生产。</Text></Box>
+        <Box style={{ gap: 4 }}><Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>STEP 03</Text><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>印刷生产</Text><Text style={{ fontSize: 14, color: '#69707D' }}>按物料选择纸张、工艺与数量，全程跟进进度。</Text></Box>
+        <Box style={{ gap: 4 }}><Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>STEP 04</Text><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>后道加工</Text><Text style={{ fontSize: 14, color: '#69707D' }}>覆膜、烫金、UV、模切、装订、折叠与包装。</Text></Box>
+        <Box style={{ gap: 4 }}><Text style={{ fontSize: 12, color: '#EB6100', letterSpacing: 3 }}>STEP 05</Text><Text style={{ fontSize: 19, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>清点验收</Text><Text style={{ fontSize: 14, color: '#69707D' }}>数量、色差、工艺与包装检查后交付。</Text></Box>
+      </Box>
+      <Box style={{ width: 556, height: 430, justifyContent: 'space-between' }}>
+        <Box style={{ gap: 8 }}>
+          <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>常见物料</Text>
+          <Text style={{ fontSize: 18, color: '#1B2029', lineHeight: 1.6, eaFontFamily: '腾讯体 W7' }}>宣传册 · 折页 · 海报<br />名片 · 展板 · 展架<br />包装与贴纸 · 会议资料袋</Text>
+        </Box>
+        <Box style={{ width: 556, height: 1, background: '#E6E2DB' }} />
+        <Box style={{ gap: 8 }}>
+          <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>我们负责</Text>
+          <Text style={{ fontSize: 16, color: '#1B2029', lineHeight: 1.7 }}>物料规格建议 · 印前文件整理 · 供应商协同 · 打样跟进<br />生产进度跟踪 · 到货清点 · 问题返工协调</Text>
+        </Box>
+        <Text style={{ fontSize: 13, color: '#69707D', lineHeight: 1.5 }}>具体材质、工艺、交期与报价按物料类型和数量确认，以打样为准。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>09</Text>
+    </Box>
+  </Box>
+</Slide>

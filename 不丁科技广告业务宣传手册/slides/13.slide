@@ -1,0 +1,50 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 26 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>03 / PROMOTION & GROWTH</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>互联网推广：让每一次触达可追踪</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ width: 1160, height: 430, justifyContent: 'space-between' }}>
+      <Box style={{ flexDirection: 'row', width: 1160, height: 96, alignItems: 'center', gap: 24 }}>
+        <Text style={{ fontSize: 15, color: '#EB6100', letterSpacing: 2, width: 120 }}>01 / 入口</Text>
+        <Box style={{ width: 1, height: 60, background: '#EB6100' }} />
+        <Box style={{ gap: 6 }}>
+          <Text style={{ fontSize: 20, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>官网与落地页</Text>
+          <Text style={{ fontSize: 14, color: '#69707D' }}>把流量承接到明确的信息与动作上，而不是散落在各处。</Text>
+        </Box>
+      </Box>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+      <Box style={{ flexDirection: 'row', width: 1160, height: 96, alignItems: 'center', gap: 24 }}>
+        <Text style={{ fontSize: 15, color: '#EB6100', letterSpacing: 2, width: 120 }}>02 / 内容</Text>
+        <Box style={{ width: 1, height: 60, background: '#EB6100' }} />
+        <Box style={{ gap: 6 }}>
+          <Text style={{ fontSize: 20, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>内容与 SEO</Text>
+          <Text style={{ fontSize: 14, color: '#69707D' }}>围绕真实问题组织内容，让用户在搜索时先看到你。</Text>
+        </Box>
+      </Box>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+      <Box style={{ flexDirection: 'row', width: 1160, height: 96, alignItems: 'center', gap: 24 }}>
+        <Text style={{ fontSize: 15, color: '#EB6100', letterSpacing: 2, width: 120 }}>03 / 触达</Text>
+        <Box style={{ width: 1, height: 60, background: '#EB6100' }} />
+        <Box style={{ gap: 6 }}>
+          <Text style={{ fontSize: 20, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>微信生态与社媒</Text>
+          <Text style={{ fontSize: 14, color: '#69707D' }}>公众号、社群、短视频与 H5 活动，按渠道语境改写表达。</Text>
+        </Box>
+      </Box>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+      <Box style={{ flexDirection: 'row', width: 1160, height: 96, alignItems: 'center', gap: 24 }}>
+        <Text style={{ fontSize: 15, color: '#EB6100', letterSpacing: 2, width: 120 }}>04 / 复盘</Text>
+        <Box style={{ width: 1, height: 60, background: '#EB6100' }} />
+        <Box style={{ gap: 6 }}>
+          <Text style={{ fontSize: 20, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>数据与迭代</Text>
+          <Text style={{ fontSize: 14, color: '#69707D' }}>按约定的口径回收数据，调整内容、渠道与节奏。</Text>
+        </Box>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>13</Text>
+    </Box>
+  </Box>
+</Slide>

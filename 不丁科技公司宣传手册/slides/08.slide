@@ -1,0 +1,27 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 26 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>02 / WHAT WE DO</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>六项能力，一条交付链路</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, height: 440, gap: 64 }}>
+      <Box style={{ width: 380, height: 440, justifyContent: 'center', gap: 20 }}>
+        <Text style={{ fontSize: 24, color: '#1B2029', lineHeight: 1.4, eaFontFamily: '腾讯体 W7' }}>从需求、开发到上线与长期维护，能力围绕同一条链路组织。</Text>
+        <Text style={{ fontSize: 16, color: '#69707D', lineHeight: 1.7 }}>软件交付、内容可见度与业务协同不是三个部门，而是同一支团队的不同工序。</Text>
+      </Box>
+      <Box style={{ width: 716, height: 440, justifyContent: 'space-between' }}>
+        <Text style={{ fontSize: 16, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>01</span>　GEO · AI 搜索可见度优化　<span style={{ color: '#69707D', fontSize: 14 }}>让品牌成为 AI 给出的答案</span></Text>
+        <Text style={{ fontSize: 16, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>02</span>　AI 原生软件定制　<span style={{ color: '#69707D', fontSize: 14 }}>需求到上线全链路交付</span></Text>
+        <Text style={{ fontSize: 16, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>03</span>　企业信息化与智能协同　<span style={{ color: '#69707D', fontSize: 14 }}>以 UNO ECP 为底座</span></Text>
+        <Text style={{ fontSize: 16, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>04</span>　微信生态 · 小程序 · H5　<span style={{ color: '#69707D', fontSize: 14 }}>公众号到移动端一体化</span></Text>
+        <Text style={{ fontSize: 16, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>05</span>　数据智能与洞察　<span style={{ color: '#69707D', fontSize: 14 }}>采集、清洗、建模与可视化</span></Text>
+        <Text style={{ fontSize: 16, color: '#1B2029' }}><span style={{ color: '#EB6100', fontWeight: 'bold' }}>06</span>　知识产权智能维权　<span style={{ color: '#69707D', fontSize: 14 }}>发现到投诉全链路 AI Skill</span></Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>08</Text>
+    </Box>
+  </Box>
+</Slide>

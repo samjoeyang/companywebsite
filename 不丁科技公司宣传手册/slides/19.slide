@@ -1,0 +1,32 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#141A23', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 20 }}>
+    <Box style={{ gap: 10 }}>
+      <Text style={{ fontSize: 13, color: '#FF9138', letterSpacing: 3 }}>04 / TECH FOUNDATION</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#F5F1EB', eaFontFamily: '腾讯体 W7' }}>UNO ECP 的技术底座</Text>
+      <Box style={{ width: 1160, height: 1, background: '#2B3442' }} />
+    </Box>
+    <Box style={{ width: 1160, height: 400, justifyContent: 'space-between' }}>
+      <Box style={{ flexDirection: 'row', width: 1160, height: 82, alignItems: 'center', borderLeft: '4px solid #EB6100', paddingLeft: 24, gap: 28 }}>
+        <Text style={{ fontSize: 18, color: '#EB6100', width: 180, eaFontFamily: '腾讯体 W7' }}>接入层</Text>
+        <Text style={{ fontSize: 15, color: '#F5F1EB' }}>Cloudflare 边缘 → 宿主机隧道 → Nginx（80/443，统一入口与静态直出）</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', width: 1160, height: 82, alignItems: 'center', borderLeft: '4px solid #EB6100', paddingLeft: 24, gap: 28 }}>
+        <Text style={{ fontSize: 18, color: '#EB6100', width: 180, eaFontFamily: '腾讯体 W7' }}>应用层</Text>
+        <Text style={{ fontSize: 15, color: '#F5F1EB' }}>React 18 + Ant Design Pro ｜ Django 5.2 + DRF；模块化单体，Web / Worker / 长连接 / MCP 进程隔离</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', width: 1160, height: 82, alignItems: 'center', borderLeft: '4px solid #EB6100', paddingLeft: 24, gap: 28 }}>
+        <Text style={{ fontSize: 18, color: '#EB6100', width: 180, eaFontFamily: '腾讯体 W7' }}>数据层</Text>
+        <Text style={{ fontSize: 15, color: '#F5F1EB' }}>PostgreSQL 17（pgvector）唯一业务库 ｜ Redis 6.2 缓存 / 队列 / 实时通道 ｜ MinIO 对象存储</Text>
+      </Box>
+      <Box style={{ flexDirection: 'row', width: 1160, height: 82, alignItems: 'center', borderLeft: '4px solid #EB6100', paddingLeft: 24, gap: 28 }}>
+        <Text style={{ fontSize: 18, color: '#EB6100', width: 180, eaFontFamily: '腾讯体 W7' }}>集成层</Text>
+        <Text style={{ fontSize: 15, color: '#F5F1EB' }}>OAuth2 / OIDC · RBAC · 多租户存储路由 · 企微 / 钉钉 / 飞书网关 · WebSocket 通知</Text>
+      </Box>
+    </Box>
+    <Text style={{ fontSize: 13, color: '#A9B2C0', lineHeight: 1.6 }}>代码规模口径：16 个自研 Django app、113 个数据模型、82 个 ViewSet（全量代码分析，2026-09）；功能清单记录 395 项已完成功能（2026-06）。</Text>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#A9B2C0', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#A9B2C0' }}>19</Text>
+    </Box>
+  </Box>
+</Slide>

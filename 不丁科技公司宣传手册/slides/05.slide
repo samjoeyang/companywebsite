@@ -1,0 +1,41 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 26 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>01 / OUR JOURNEY</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>从一行代码到 AI 时代</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ width: 1160, height: 300, justifyContent: 'flex-start' }}>
+      <Box style={{ width: 1160, height: 1, background: '#EB6100', marginTop: 130 }} />
+      <Box style={{ flexDirection: 'row', width: 1160, marginTop: -130, justifyContent: 'space-between' }}>
+        <Box style={{ width: 260, alignItems: 'center', gap: 12 }}>
+          <Text style={{ fontSize: 15, color: '#1B2029', lineHeight: 1.5, textAlign: 'center' }}>起点｜第一代 ECP<br />从想法变成产品</Text>
+          <Box style={{ width: 14, height: 14, background: '#EB6100', borderRadius: 7 }} />
+          <Text style={{ fontSize: 18, color: '#1B2029', fontWeight: 'bold' }}>2014–2015</Text>
+        </Box>
+        <Box style={{ width: 260, alignItems: 'center', gap: 12 }}>
+          <Text style={{ fontSize: 15, color: '#1B2029', lineHeight: 1.5, textAlign: 'center' }}>出发｜公司成立，<br />把技术理想变成事业</Text>
+          <Box style={{ width: 14, height: 14, background: '#EB6100', borderRadius: 7 }} />
+          <Text style={{ fontSize: 18, color: '#1B2029', fontWeight: 'bold' }}>2016</Text>
+        </Box>
+        <Box style={{ width: 260, alignItems: 'center', gap: 12 }}>
+          <Text style={{ fontSize: 15, color: '#1B2029', lineHeight: 1.5, textAlign: 'center' }}>生长｜走向微信生态、<br />H5 与数据智能</Text>
+          <Box style={{ width: 14, height: 14, background: '#EB6100', borderRadius: 7 }} />
+          <Text style={{ fontSize: 18, color: '#1B2029', fontWeight: 'bold' }}>2020+</Text>
+        </Box>
+        <Box style={{ width: 260, alignItems: 'center', gap: 12 }}>
+          <Text style={{ fontSize: 15, color: '#1B2029', lineHeight: 1.5, textAlign: 'center' }}>此刻｜拥抱大模型，<br />让工具更聪明</Text>
+          <Box style={{ width: 14, height: 14, background: '#EB6100', borderRadius: 7 }} />
+          <Text style={{ fontSize: 18, color: '#1B2029', fontWeight: 'bold' }}>NOW</Text>
+        </Box>
+      </Box>
+    </Box>
+    <Box style={{ width: 1160, height: 56, background: '#FBFAF8', borderLeft: '4px solid #EB6100', paddingLeft: 24, justifyContent: 'center' }}>
+      <Text style={{ fontSize: 18, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>十年工程积累，从一行代码走到覆盖产品、平台与 AI Skill 的完整矩阵。</Text>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>05</Text>
+    </Box>
+  </Box>
+</Slide>

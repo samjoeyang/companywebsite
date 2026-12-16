@@ -1,0 +1,39 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 14 }}>
+    <Box style={{ flexDirection: 'row', width: 1160, alignItems: 'flex-end', gap: 30 }}>
+      <Text style={{ fontSize: 88, fontWeight: 'bold', color: '#EB6100', lineHeight: 1, eaFontFamily: '腾讯体 W7' }}>23</Text>
+      <Box style={{ gap: 4, paddingBottom: 10 }}>
+        <Text style={{ fontSize: 30, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>个 AI Skill，装进日常工作</Text>
+        <Text style={{ fontSize: 14, color: '#69707D' }}>复制安装提示词，粘贴到 WorkBuddy 即可从产品门户 URL 安装。</Text>
+      </Box>
+    </Box>
+    <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    <Box style={{ flexDirection: 'row', width: 1160, height: 400, gap: 50 }}>
+      <Box style={{ width: 555, height: 400, gap: 10 }}>
+        <Text style={{ fontSize: 18, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>通用工具 · 9</Text>
+        <Text style={{ fontSize: 13, color: '#69707D', lineHeight: 1.5 }}>微信附件整理（合规版）</Text>
+        <Text style={{ fontSize: 13, color: '#69707D', lineHeight: 1.5 }}>文档审校</Text>
+        <Text style={{ fontSize: 13, color: '#69707D', lineHeight: 1.5 }}>研究依据核对</Text>
+        <Text style={{ fontSize: 13, color: '#69707D', lineHeight: 1.5 }}>酒店反偷拍与可疑设备探测</Text>
+        <Text style={{ fontSize: 13, color: '#69707D', lineHeight: 1.5 }}>官网 AI 友好化改造（GEO）</Text>
+        <Text style={{ fontSize: 13, color: '#69707D', lineHeight: 1.5 }}>精读一书智能体</Text>
+        <Text style={{ fontSize: 13, color: '#69707D', lineHeight: 1.5 }}>AI 供应商切换管家</Text>
+        <Text style={{ fontSize: 13, color: '#69707D', lineHeight: 1.5 }}>办公环境有监控</Text>
+        <Text style={{ fontSize: 13, color: '#69707D', lineHeight: 1.5 }}>授权目标漏洞扫描</Text>
+      </Box>
+      <Box style={{ width: 555, height: 400, gap: 6, borderLeft: '1px solid #E6E2DB', paddingLeft: 40 }}>
+        <Text style={{ fontSize: 18, color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>法律与维权 · 14</Text>
+        <Text style={{ fontSize: 12, color: '#69707D', lineHeight: 1.4 }}>诉讼费用计算器 · 权利核查与监测 · 侵权线索发现 · 线索研判</Text>
+        <Text style={{ fontSize: 12, color: '#69707D', lineHeight: 1.4 }}>侵权比对与风险评估 · 取证固证助手 · 平台投诉方案</Text>
+        <Text style={{ fontSize: 12, color: '#69707D', lineHeight: 1.4 }}>电商平台投诉 · 行政保护维权 · 知识产权民事诉讼</Text>
+        <Text style={{ fontSize: 12, color: '#69707D', lineHeight: 1.4 }}>刑事维权报案 · 裁判执行与监测 · 跨境知识产权维权</Text>
+        <Text style={{ fontSize: 12, color: '#69707D', lineHeight: 1.4 }}>法言法语翻译器</Text>
+        <Text style={{ fontSize: 14, color: '#EB6100', lineHeight: 1.6, marginTop: 12 }}>从确权、监测到投诉与诉讼，Skill 按维权链路组织。</Text>
+      </Box>
+    </Box>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>15</Text>
+    </Box>
+  </Box>
+</Slide>

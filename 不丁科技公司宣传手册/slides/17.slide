@@ -1,0 +1,37 @@
+<Slide style={{ width: 1280, height: 720, padding: 60, background: '#FBFAF8', fontFamily: 'Microsoft YaHei', eaFontFamily: '腾讯体 W3' }}>
+  <Box style={{ width: '100%', height: '100%', gap: 22 }}>
+    <Box style={{ gap: 12 }}>
+      <Text style={{ fontSize: 13, color: '#EB6100', letterSpacing: 3 }}>04 / SHARED PLATFORM</Text>
+      <Text style={{ fontSize: 34, fontWeight: 'bold', color: '#1B2029', eaFontFamily: '腾讯体 W7' }}>一个入口，一套账号，一次支付</Text>
+      <Box style={{ width: 1160, height: 1, background: '#E6E2DB' }} />
+    </Box>
+    <Box style={{ width: 1160, height: 400, justifyContent: 'space-between' }}>
+      <Box style={{ flexDirection: 'row', width: 1160, height: 116, alignItems: 'center', borderLeft: '5px solid #EB6100', background: '#F4F2EE', paddingLeft: 28, gap: 30 }}>
+        <Text style={{ fontSize: 24, color: '#1B2029', width: 260, eaFontFamily: '腾讯体 W7' }}>产品门户</Text>
+        <Box style={{ gap: 6 }}>
+          <Text style={{ fontSize: 16, color: '#1B2029' }}>网页应用、桌面端、AI Skill 与 API 的统一目录</Text>
+          <Text style={{ fontSize: 13, color: '#69707D' }}>products.zhenzhidaole.com</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', width: 1160, height: 116, alignItems: 'center', borderLeft: '5px solid #EB6100', background: '#F4F2EE', paddingLeft: 28, gap: 30 }}>
+        <Text style={{ fontSize: 24, color: '#1B2029', width: 260, eaFontFamily: '腾讯体 W7' }}>UNOAuth</Text>
+        <Box style={{ gap: 6 }}>
+          <Text style={{ fontSize: 16, color: '#1B2029' }}>统一身份认证中心，一次登录访问全部产品</Text>
+          <Text style={{ fontSize: 13, color: '#69707D' }}>auth.zhenzhidaole.com</Text>
+        </Box>
+      </Box>
+      <Box style={{ flexDirection: 'row', width: 1160, height: 116, alignItems: 'center', borderLeft: '5px solid #EB6100', background: '#F4F2EE', paddingLeft: 28, gap: 30 }}>
+        <Text style={{ fontSize: 24, color: '#1B2029', width: 260, eaFontFamily: '腾讯体 W7' }}>UNOPay</Text>
+        <Box style={{ gap: 6 }}>
+          <Text style={{ fontSize: 16, color: '#1B2029' }}>微信支付与支付宝统一收银，权益自动开通</Text>
+          <Text style={{ fontSize: 13, color: '#69707D' }}>pay.zhenzhidaole.com</Text>
+        </Box>
+      </Box>
+    </Box>
+    <Text style={{ fontSize: 13, color: '#69707D' }}>公开接口文档：utils.api.zhenzhidaole.com/doc　·　认证与支付入口仅用于登录和交易。</Text>
+    <Box style={{ flexDirection: 'row', width: 1160, justifyContent: 'space-between' }}>
+      <Text style={{ fontSize: 13, color: '#69707D', letterSpacing: 2 }}>不丁科技 · UNO TECH</Text>
+      <Text style={{ fontSize: 13, color: '#69707D' }}>17</Text>
+    </Box>
+  </Box>
+</Slide>
